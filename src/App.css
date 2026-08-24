@@ -1,0 +1,198 @@
+      * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+      }
+
+      body {
+          font-family: Arial, sans-serif;
+          height: 100vh;
+          overflow: hidden;
+          background: #f4f6f8;
+      }
+
+      /* =========================
+          MAIN PAGE
+      ========================== */
+
+      .page {
+          display: flex;
+          flex-direction: column;
+          height: 100vh;
+      }
+
+      /* =========================
+          HEADER
+      ========================== */
+
+      .header {
+          height: 90px;
+          background: #1f2937;
+          color: white;
+
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          padding: 0 20px;
+
+          flex-shrink: 0;
+      }
+
+      .header-title {
+          font-size: 20px;
+          font-weight: bold;
+      }
+      .header-body {
+        font-size: 18px;
+      }
+
+      .header-status {
+          font-size: 14px;
+          color: #d1d5db;
+      }
+
+      /* =========================
+          CONTENT
+      ========================== */
+
+      .content {
+          display: flex;
+          flex: 1;
+          min-height: 0;
+      }
+
+      /* =========================
+          LEFT SIDEBAR
+      ========================== */
+
+      .sidebar {
+          width: 420px;
+          background: #111827;
+          color: white;
+
+          overflow-y: auto;
+
+          flex-shrink: 0;
+      }
+
+      .sidebar-title {
+          padding: 15px;
+          font-size: 14px;
+          font-weight: bold;
+          color: #9ca3af;
+          border-bottom: 1px solid #374151;
+      }
+
+      .line-item {
+          padding: 14px 15px;
+          cursor: pointer;
+
+          border-bottom: 1px solid #1f2937;
+
+          transition: background 0.2s;
+      }
+
+      .line-item:hover {
+          background: #374151;
+      }
+
+      .line-item.active {
+          background: #2563eb;
+      }
+
+      /* =========================
+          MAIN BODY
+      ========================== */
+
+      .main {
+          flex: 1;
+
+          padding: 15px;
+
+          min-width: 0;
+          min-height: 0;
+
+          display: flex;
+          flex-direction: column;
+      }
+
+      /* =========================
+          CHART HEADER
+      ========================== */
+
+      .chart-header {
+          height: 50px;
+
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          background: white;
+
+          padding: 0 15px;
+
+          border: 1px solid #ddd;
+          border-bottom: none;
+
+          flex-shrink: 0;
+      }
+
+      .chart-title {
+          font-size: 17px;
+          font-weight: bold;
+      }
+
+      .chart-info {
+          font-size: 13px;
+          color: #666;
+      }
+
+      /* =========================
+          CHART CONTAINER
+      ========================== */
+
+      .chart-container {
+          flex: 1;
+
+          background: rgb(4, 3, 3);
+
+          border: 1px solid #6c1bee;
+
+          min-height: 0;
+
+          position: relative;
+      }
+
+      #chart {
+          width: 100%;
+          height: 100%;
+      }
+
+      select {
+        width: 200px;
+        padding: 5px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        background-color: white;
+        color: #333;
+        cursor: pointer;
+    }
+
+    select:focus {
+        outline: none;
+        border-color: #007bff;
+    }
+
+    option {
+        padding: 10px;
+        font-size: 16px;
+        background-color: white;
+        color: #333;
+    }
+
+    option:hover {
+        background-color: #007bff;
+        color: white;
+    }
