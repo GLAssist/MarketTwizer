@@ -38,6 +38,7 @@ export const {
   setStockDetails,
   setStockDetailsStatus,
   setStockDetailsError,
+  setApiConfigurationError,
   setSelectedStock
 } = detailSlice.actions;
 

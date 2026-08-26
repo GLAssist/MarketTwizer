@@ -29,28 +29,35 @@
           height: 90px;
           background: #1f2937;
           color: white;
-
           display: flex;
           align-items: center;
           justify-content: space-between;
-
           padding: 0 20px;
-
           flex-shrink: 0;
       }
 
       .header-title {
-          font-size: 20px;
+          font-size: 10px;
           font-weight: bold;
       }
+
       .header-body {
-        font-size: 18px;
+          display: grid;
+          grid-template-columns: auto auto auto;
+          grid-template-rows: auto auto;
+          gap: 16px;
+          padding: 16px;
+          justify-content: left;
+          font-size: 14px;
       }
 
-      .header-status {
-          font-size: 14px;
-          color: #d1d5db;
+      .header-element {
+          padding: 5px;
+          margin: 5px;
+          text-align: center;
       }
+
+
 
       /* =========================
           CONTENT
@@ -85,11 +92,9 @@
       }
 
       .line-item {
-          padding: 14px 15px;
+          padding: 5px 5px;
           cursor: pointer;
-
           border-bottom: 1px solid #1f2937;
-
           transition: background 0.2s;
       }
 
@@ -107,12 +112,9 @@
 
       .main {
           flex: 1;
-
           padding: 15px;
-
           min-width: 0;
           min-height: 0;
-
           display: flex;
           flex-direction: column;
       }
@@ -123,18 +125,13 @@
 
       .chart-header {
           height: 50px;
-
           display: flex;
           align-items: center;
           justify-content: space-between;
-
           background: white;
-
           padding: 0 15px;
-
           border: 1px solid #ddd;
           border-bottom: none;
-
           flex-shrink: 0;
       }
 
@@ -154,13 +151,9 @@
 
       .chart-container {
           flex: 1;
-
           background: rgb(4, 3, 3);
-
           border: 1px solid #6c1bee;
-
           min-height: 0;
-
           position: relative;
       }
 
@@ -168,31 +161,3 @@
           width: 100%;
           height: 100%;
       }
-
-      select {
-        width: 200px;
-        padding: 5px;
-        font-size: 16px;
-        border: 1px solid #ccc;
-        border-radius: 6px;
-        background-color: white;
-        color: #333;
-        cursor: pointer;
-    }
-
-    select:focus {
-        outline: none;
-        border-color: #007bff;
-    }
-
-    option {
-        padding: 10px;
-        font-size: 16px;
-        background-color: white;
-        color: #333;
-    }
-
-    option:hover {
-        background-color: #007bff;
-        color: white;
-    }

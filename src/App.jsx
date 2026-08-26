@@ -1,7 +1,7 @@
 import './App.css'
 import { Chart } from './components/chart/chart.jsx'
-import { EmaVsPrice } from './components/ema10displaychart/emaVsPrice.jsx'
-import { Ema10DisplaySpace } from './components/ema10displayspace.jsx'
+import { EmaVsPrice } from './components/sidebar/emaVsPrice.jsx'
+import { HeaderSpace } from './components/header/headerspace.jsx'
 
 function App() {
   return (
@@ -11,7 +11,7 @@ function App() {
           Trading Dashboard
         </div>
         <div className='header-body'>
-        <Ema10DisplaySpace></Ema10DisplaySpace>
+          <HeaderSpace></HeaderSpace>
         </div>
         <div className="header-status">
           ● Connected
@@ -21,9 +21,6 @@ function App() {
 
       <div className="content">
         <aside className="sidebar">
-          <div className="sidebar-title">
-            Price vs 10-Ema
-          </div>
           <EmaVsPrice></EmaVsPrice>
         </aside>
 

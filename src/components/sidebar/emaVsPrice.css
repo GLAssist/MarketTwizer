@@ -1,0 +1,21 @@
+.ema10-chart {
+    table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: separate;
+        border-spacing: 1px;
+        padding: 5px;
+
+        thead td {
+            width:auto;
+            padding: 4px 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        tbody td {
+            padding: 4px 15px;
+            font-size: 10px;
+        }
+    }
+}
